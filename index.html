@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shifra - Web Virtual Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">WEB-BASED VIRTUAL ASSISTANT</p>
+        <h1>Shifra</h1>
+        <p class="subtitle">Your lightweight voice & text assistant</p>
+      </div>
+      <div class="status" id="status">Ready</div>
+    </header>
+
+    <section class="assistant-card">
+      <div class="orb" aria-hidden="true">
+        <span class="orb-dot"></span>
+      </div>
+
+      <p id="greeting" class="greeting">Hello! I am Shifra.</p>
+      <p id="heard" class="heard">Click the microphone or type a command.</p>
+      <div id="response" class="response" aria-live="polite">
+        I am ready to help you.
+      </div>
+
+      <div class="controls">
+        <button id="voiceBtn" class="primary-btn" type="button">
+          🎙️ Talk to Shifra
+        </button>
+      </div>
+
+      <div class="text-controls">
+        <input
+          id="commandInput"
+          type="text"
+          autocomplete="off"
+          placeholder="Type a command, e.g. 'what is the time?'"
+          aria-label="Command input"
+        >
+        <button id="sendBtn" type="button">Send</button>
+      </div>
+
+      <div class="examples">
+        <span>Try:</span>
+        <button class="example" data-command="what is the time">time</button>
+        <button class="example" data-command="what is the date">date</button>
+        <button class="example" data-command="open youtube">YouTube</button>
+        <button class="example" data-command="show my list">to-do</button>
+        <button class="example" data-command="what is python">Wikipedia</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <h2>To-Do List</h2>
+          <button id="clearTodosBtn" class="small-btn" type="button">Clear</button>
+        </div>
+        <form id="todoForm" class="todo-form">
+          <input id="todoInput" type="text" placeholder="Add a task..." maxlength="120">
+          <button type="submit">Add</button>
+        </form>
+        <ul id="todoList"></ul>
+        <p id="emptyTodos" class="muted">No tasks yet.</p>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <h2>Quick Commands</h2>
+        </div>
+        <ul class="command-list">
+          <li><code>hello</code> — greet Shifra</li>
+          <li><code>time</code> — current time</li>
+          <li><code>date</code> — current date</li>
+          <li><code>open google</code> — open Google</li>
+          <li><code>open youtube</code> — open YouTube</li>
+          <li><code>search youtube for python</code> — YouTube search</li>
+          <li><code>weather in Bengaluru</code> — weather lookup</li>
+          <li><code>tell me about Python</code> — Wikipedia summary</li>
+          <li><code>add to my list study Python</code> — add task</li>
+          <li><code>show my list</code> — show tasks</li>
+          <li><code>change theme to blue</code> — change theme</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer>
+      <p>Built with HTML5, CSS3, JavaScript, Web Speech API, REST APIs and localStorage.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
